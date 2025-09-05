@@ -17,7 +17,18 @@
 * **Fixing the upload on slow networks**
 * **Moving the config file from /etc/nettest.conf** (to some standard destination)
 * **Existing GUI client to use nettest 2.0** (instead of the node-based engine)
+* **Create an installable package** (and add this to the Microsoft Store)
 
 # Signal Tracker
 * **Modify the signal tracker to use nettest 2.0** (instead of iPerf 3)
 * **Add functionality for continuous measurements and limiting the bandwidth**
+
+# Flutter Client
+* **Modify the client to use nettest 2.0** (instead of the legacy engine)
+
+# MacOS Client
+* **Modify the client to use nettest 2.0** (instead of the node-based engine)**
+
+# Linux Client
+* **Modify the client to use nettest 2.0** (instead of the node-based engine)**
+* **Create a .deb package**
