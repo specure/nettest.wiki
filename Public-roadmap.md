@@ -18,5 +18,5 @@
 * **Moving the config file from /etc/nettest.conf** (to some standard destination)
 
 # Signal Tracker
-* **Modify the signal tracker to use nettest 2.0 instead of iPerf 3
-* **Add functionality for continuous measurements and limiting the bandwidth
+* **Modify the signal tracker to use nettest 2.0** (instead of iPerf 3)
+* **Add functionality for continuous measurements and limiting the bandwidth**
