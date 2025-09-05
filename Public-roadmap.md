@@ -16,6 +16,7 @@
 # Windows client
 * **Fixing the upload on slow networks**
 * **Moving the config file from /etc/nettest.conf** (to some standard destination)
+* **Existing GUI client to use nettest 2.0** (instead of the node-based engine)
 
 # Signal Tracker
 * **Modify the signal tracker to use nettest 2.0** (instead of iPerf 3)
